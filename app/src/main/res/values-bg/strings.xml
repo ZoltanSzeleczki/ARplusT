@@ -1,0 +1,462 @@
+<resources>
+	<string name="app_name">Звукозапис</string>
+
+	<string name="records">Записи</string>
+	<string name="settings">Настройки</string>
+	<string name="setup">Настройка</string>
+	<string name="welcome_1">Добре дошли в простото и бързо приложение</string>
+	<string name="rate_app">Оцени приложението</string>
+	<string name="store_records_public">Съхранявай записите в общата директория</string>
+	<string name="record_in_stereo">Записвай стерео</string>
+
+	<string name="dynamic_theme_colors">Динамични цветове на темата</string>
+	<string name="dark_theme">Тъмна тема</string>
+	<string name="record_name_format">Формат на името на записа</string>
+	<string name="version">Версия %s</string>
+
+	<plurals name="years">
+		<item quantity="one">година</item>
+		<item quantity="other">години</item>
+	</plurals>
+	<plurals name="days">
+		<item quantity="one">ден</item>
+		<item quantity="other">дни</item>
+	</plurals>
+
+	<string name="msg_recording_permanently_deleted">Записът \'%1$s\' е изтрит завинаги</string>
+	<string name="msg_recording_moved_to_trash">Записът \'%1$s\' е преместен в кошчето</string>
+	<string name="msg_few_recordings_moved_to_trash">%1$d от %2$d записа са преместени в кошчето</string>
+	<string name="msg_move_to_trash_failed">Грешка при преместването на записа в кошчето</string>
+	<string name="msg_multiple_move_to_trash_failed">Грешка при преместването на записите в кошчето.</string>
+	<string name="msg_recording_canceled">Отмененият запис е преместен в кошчето</string>
+	<string name="msg_recording_restored">Записът \'%1$s\' е възстановен</string>
+
+	<string name="msg_record_renamed">Записът е преименуван на \'%1$s\'</string>
+
+	<string name="msg_recording_saved_with_name">Записът е запазен с название: %s</string>
+	<string name="msg_save_recording_failed">Грешка при запазването на записа.</string>
+	<string name="msg_not_enough_storage_space">Няма достатъчно място за съхранение. Освободете място и опитайте отново.</string>
+	<string name="msg_file_operation_failed">Грешка при операцията с файла. Опитайте отново</string>
+	<string name="msg_name_cannot_be_empty">Името не може да бъде празно</string>
+	<string name="msg_permission_microphone_denied">Необходимо е разрешение за микрофон за запис на звук. Моля, предоставете разрешението, за да използвате тази функция.</string>
+	<string name="msg_permission_system_audio_denied">Разрешението за записване на системния звук не е предоставено. Разрешете го, за да записвате какво възпроизвеждат други приложения.</string>
+	<string name="action_undo">ОТМЯНА</string>
+	<string name="msg_operation_failed_generic">Операцията е неуспешна</string>
+
+	<string name="recording_duration">Продължителност на записа</string>
+	<string name="recording_duration_subtitle">Автоматично стартирай нов файл при достигане на това ограничение</string>
+	<string name="new_recording_part_started">Стартирана е нова част от записа</string>
+	<string name="duration_picker_hint">Въведете часове и минути</string>
+	<string name="error_duration_at_least_one_minute">Продължителността трябва да е поне 1 минута</string>
+	<string name="warning_duration_limit_recommended">Записите по-дълги от 2 часа не се препоръчват, тъй като може да загубите целия записан напредък при грешка</string>
+
+	<string name="keep_screen_on">Екранът да е винаги включен при запис</string>
+	<string name="records_author_name">Автор на записите</string>
+	<string name="record_author">Автор на записа</string>
+	<string name="records_author_name_hint">Автор</string>
+	<string name="info_record_author_name">Задава тага изпълнител/автор, вграден в метаданните на всеки нов запис. Това название ще се показва в музикални плейъри и файлови мениджъри.</string>
+	<string name="total_duration">Обща продължителност: %s</string>
+	<string name="total_record_count">Общ брой записи: %d</string>
+	<string name="available_space">Свободно място: %s</string>
+	<string name="delete_all2">Изтрий всички</string>
+	<string name="delete_all3">Изпразни кошчето</string>
+	<string name="records_were_removed">Някои файлове с записи не бяха намерени в директорията. Вероятно са изтрити или преместени.</string>
+	<string name="title_file_is_not_available">Няма достъп до файла с записа!</string>
+	<string name="details_file_is_not_available">За съжаление приложението вече няма достъп до публичното хранилище на Android.\nМожете да намерите файла с записа на вашия смартфон на следното място:\n%s</string>
+	<string name="warning">Внимание!</string>
+	<string name="move_record_to_trash">Преместване в кошчето %s?</string>
+	<string name="delete_record">Изтриване на записа %s?</string>
+	<string name="delete_record_forever">Изтриване на записа %s завинаги?</string>
+	<plurals name="delete_selected_records">
+		<item quantity="one">Преместване в кошчето на %d избран запис?</item>
+		<item quantity="other">Преместване в кошчето на %d избрани записа?</item>
+	</plurals>
+	<plurals name="download_selected_records">
+		<item quantity="one">Копиране на %d избран запис в директорията \'Изтеглени\'?</item>
+		<item quantity="other">Копиране на %d избрани записа в директорията \'Изтеглени\'?</item>
+	</plurals>
+	<string name="start_recording">Стартирай запис</string>
+	<string name="recording_feature_disabled">Функцията за запис е деактивирана</string>
+	<string name="restore_record">Възстановяване на записа %s?</string>
+	<string name="delete_all_records">Да се изтрият ли всички записи?</string>
+	<string name="delete_all_records2">Изпразване на кошчето? Всички записи ще бъдат изтрити завинаги.</string>
+	<string name="all_records_deleted">Всички записи са изтрити</string>
+	<string name="failed_to_delete_all_records">Възникна грешка, записите не са изтрити</string>
+	<string name="please_select_record_to_share">Изберете запис, за да го споделите</string>
+	<string name="update_record_name">Промяна на названието</string>
+	<string name="update_name_and_description">Обновяване на име и описание</string>
+	<string name="recording">Запис: %s</string>
+	<string name="recording_is_on">Записване</string>
+	<string name="recording_progress">Записване&#8230;</string>
+	<string name="recording_paused">Пауза</string>
+	<string name="playback">Възпроизвеждане: %s</string>
+	<string name="empty">Празно</string>
+	<string name="items_selected"> %d избрани</string>
+	<string name="no_records">Няма записи</string>
+	<string name="no_bookmarks">Няма отметки</string>
+	<string name="bookmarks">Отметки</string>
+	<string name="share_record">Споделяне: %s</string>
+	<plurals name="share_records_count">
+		<item quantity="one">Споделяне на %d запис</item>
+		<item quantity="other">Споделяне на %d записа</item>
+	</plurals>
+	<string name="import_progress">Импортиране на аудио файл&#8230;</string>
+	<string name="btn_import">Импортиране</string>
+	<string name="processing_canceled">Обработката е прекратена</string>
+	<string name="record_processing">Обработка на аудио&#8230;</string>
+	<string name="request">Обратна връзка</string>
+	<string name="email_clients_not_found">Не е намерено приложение за имейл</string>
+	<string name="send_email">Изпращане по имейл&#8230;</string>
+	<string name="open_record_with">Отваряне на %s с</string>
+	<string name="delete">Изтриване</string>
+	<string name="restore">Възстановяване</string>
+	<string name="info">Информация</string>
+	<string name="rename">Преименуване</string>
+	<string name="dont_ask_again">Не питай отново</string>
+	<string name="dont_show_next_time">Не показвай следващия път</string>
+	<string name="open_with">Отваряне с&#8230;</string>
+	<string name="save_as">Запазване като&#8230;</string>
+	<string name="downloading">Копиране: %s</string>
+	<plurals name="downloading_success_count">
+		<item quantity="one">%d запис е копиран успешно</item>
+		<item quantity="other">%d записа са копирани успешно</item>
+	</plurals>
+	<plurals name="move_records_success_count">
+		<item quantity="one">%d запис е преместен успешно</item>
+		<item quantity="other">%d записа са преместени успешно</item>
+	</plurals>
+	<string name="downloading_success_and_fail_count">%1$d записа са копирани успешно и %2$d са неуспешни</string>
+	<string name="moving_records_success_and_fail_count">%1$d записа са преместени успешно и %2$d са неуспешни</string>
+	<string name="downloading_success">%s е копиран в директорията \'Изтеглени\'</string>
+	<string name="move_record_success">%s е преместен в частната директория на приложението</string>
+	<plurals name="downloading_failed_count">
+		<item quantity="one">Неуспешно копиране на %d запис</item>
+		<item quantity="other">Неуспешно копиране на %d записа</item>
+	</plurals>
+	<plurals name="move_records_failed_count">
+		<item quantity="one">Неуспешно преместване на %d запис</item>
+		<item quantity="other">Неуспешно преместване на %d записа</item>
+	</plurals>
+	<string name="record_will_be_copied_into_downloads">Записът ще бъде копиран в директорията \'Изтеглени\'</string>
+	<string name="record_name_will_be_copied_into_downloads">Записът \'%s\' ще бъде копиран в директорията \'Изтеглени\'</string>
+	<string name="move_record_failed">Неуспешно преместване: %s</string>
+	<string name="downloading_failed">Неуспешно копиране: %s</string>
+	<string name="downloading_failed_file_already_exists">Неуспешно копиране. Файл с название %s вече съществува</string>
+	<string name="downloading_cancel">Копирането е отменено</string>
+	<string name="share">Споделяне</string>
+	<string name="ask_to_rename">Показвай диалог за преименуване след завършване на записа</string>
+	<string name="record_moved_into_trash">Записът е преместен в кошчето</string>
+	<string name="selected_records_moved_into_trash">Избраните записи са преместени в кошчето</string>
+	<string name="all_records_deleted_successfully">Всички записи са изтрити успешно</string>
+	<string name="record_deleted_successfully">Записът е изтрит успешно</string>
+	<string name="record_restored_successfully">Записът е възстановен успешно</string>
+	<string name="record_imported_successfully">Записът е импортиран успешно</string>
+	<string name="cant_import_files">Не може да се импортират файловете</string>
+	<string name="by_date">По дата (най-нови)</string>
+	<string name="by_date_desc">По дата (най-стари)</string>
+	<string name="by_name">По название (А-Я)</string>
+	<string name="by_name_desc">По название (Я-А)</string>
+	<string name="by_duration">По продължителност (най-дълги)</string>
+    <string name="by_duration_desc">По продължителност (най-кратки)</string>
+    <string name="filter">Филтър</string>
+	<string name="clear">Изчисти</string>
+	<string name="filter_dismiss">Затвори филтъра</string>
+	<string name="filter_no_options">Няма записи за филтриране</string>
+	<string name="search">Търсене</string>
+	<string name="search_records_hint">Търсене в записите</string>
+	<string name="search_close">Затваряне на търсенето</string>
+	<string name="search_clear">Изчистване на търсенето</string>
+	<string name="no_search_results">Няма намерени записи за „%1$s“</string>
+	<string name="need_write_permission">Приложението изисква разрешение за достъп до публичното хранилище. Ако не е разрешено, записите ще бъдат съхранени в частната директория на приложението</string>
+	<string name="rec_name">Име:</string>
+	<string name="rec_format">Формат:</string>
+	<string name="rec_duration">Продължителност:</string>
+	<string name="rec_size">Размер:</string>
+	<string name="rec_created">Създаден:</string>
+	<string name="rec_location">Местоположение на файла:</string>
+	<string name="rec_description">Описание</string>
+	<string name="rec_description_hint">Добавете описание за този запис</string>
+	<string name="edit_description">Редактиране на описанието</string>
+	<string name="add_description">Добави описание</string>
+	<string name="write_description_into_file">Запишете описанието в аудио файла</string>
+	<string name="save_description_to_file">Също така запазете в аудио файл</string>
+	<string name="msg_saved_successfully">Успешно запазено</string>
+	<string name="naming">Именуване:</string>
+	<string name="private_dir_warning">Записите ще бъдат съхранени в частната директория на приложението, която не е видима за другите приложения</string>
+	<string name="public_dir_warning">Записите ще бъдат съхранени в общата директория на устройството, която е видима за другите приложения</string>
+	<string name="lost_records">Изгубени записи</string>
+	<string name="trash">Кошче</string>
+	<string name="trash_info">Записите в кошчето ще бъдат изтрити за постоянно след 60 дни.</string>
+	<string name="file_browser">Файлов браузър</string>
+	<string name="private_dir">Частна директория</string>
+	<string name="public_dir">Публична директория</string>
+	<string name="found_in_the_app">Намерен в приложението</string>
+	<string name="not_found_in_the_app">Не е намерен в приложението</string>
+	<string name="in_trash">В кошчето</string>
+
+	<string name="recording_settings">Настройки за записа</string>
+
+	<string name="today">Днес</string>
+	<string name="yesterday">Вчера</string>
+
+	<string name="btn_save">Запази</string>
+	<string name="btn_cancel">Откажи</string>
+	<string name="btn_yes">Да</string>
+	<string name="btn_ok">Добре</string>
+	<string name="btn_got_it">Разбрах</string>
+	<string name="btn_no">Не</string>
+	<string name="btn_play">Възпроизвеждане</string>
+	<string name="btn_previous">Предишен</string>
+	<string name="btn_next">Следващ</string>
+	<string name="btn_deny">Забрани</string>
+	<string name="btn_details">Подробности</string>
+	<string name="btn_get_started">Стартиране</string>
+	<string name="btn_apply">Прилагане</string>
+	<string name="btn_reset">Нулиране</string>
+	<string name="btn_recommended">Препоръчано</string>
+	<string name="btn_dismiss">Затваряне</string>
+	<string name="view">Преглед</string>
+	<string name="view_records">Преглед на записите</string>
+	<string name="move_records_needed">Необходимо е преместване на записите</string>
+	<string name="moving_record">Преместване на запис: %s</string>
+	<string name="moving_record_cancel">Преместването е отменено</string>
+	<string name="move_records_info">Някои от вашите записи все още се съхраняват в публичното хранилище. Скоро публичното хранилище няма да бъде достъпно за приложението. Трябва да ги преместим в частната директория на приложението.</string>
+
+	<string name="info_format"><b>M4a</b> форматът е кодиран с AAC аудио кодек, осигурява добро качество и малък размер. <b>(препоръчан)</b>
+		\n<b>Wav</b> е формат за некомпресирани аудио данни. Заема много повече място от другите формати. Необходим е за специфични случаи.
+		\n<b>3gp</b> е мултимедиен контейнерен формат, разработен за мобилни телекомуникационни услуги. Използвайте го, ако трябва да спестите място.
+		</string>
+
+	<string name="info_format_m4a_html"><![CDATA[<b>M4a</b> форматът е кодиран с AAC аудио кодек, осигурява добро качество и малък размер. <b>(препоръчан)</b>]]></string>
+	<string name="info_format_wav_html"><![CDATA[<b>Wav</b> е формат за некомпресирани аудио данни. Заема много повече място от другите формати. Необходим е за специфични случаи.]]></string>
+	<string name="info_format_3gp_html"><![CDATA[<b>3gp</b> е мултимедиен контейнерен формат, разработен за мобилни телекомуникационни услуги. Използвайте го, ако трябва да спестите място.]]></string>
+
+	<string name="info_frequency"><b>Честота на дискретизация</b> е броят на аудио проби в секунда.
+		\n<b>48kHz</b> е честотата на дискретизация, използвана за DVD дискове.
+		\n<b>44,1kHz</b> е честотата на дискретизация на аудио CD дискове. <b>(препоръчана)</b>
+		\n<b>22kHz</b> е популярна честота за ниски битрейти като 64 kbps.
+		\n <b>8kHz</b> честотата на дискретизация е с по-малка честотна лента от съвременните телефонни системи. Не е подходяща за сериозни записи.
+		</string>
+
+	<string name="info_frequency_header_html"><![CDATA[<b>Честота на дискретизация</b> е броят на аудио проби в секунда.]]></string>
+	<string name="info_frequency_48khz_html"><![CDATA[<b>48kHz</b> е честотата на дискретизация, използвана за DVD дискове.]]></string>
+	<string name="info_frequency_44_1khz_html"><![CDATA[<b>44,1kHz</b> е честотата на дискретизация на аудио CD дискове. <b>(препоръчана)</b>]]></string>
+	<string name="info_frequency_22khz_html"><![CDATA[<b>22kHz</b> е популярна честота за ниски битрейти като 64 kbps.]]></string>
+	<string name="info_frequency_8khz_html"><![CDATA[<b>8kHz</b> честотата на дискретизация е с по-малка честотна лента от съвременните телефонни системи. Не е подходяща за сериозни записи.]]></string>
+
+	<string name="info_bitrate"><b>Битрейт</b> е размерът на данните в секунда звук. Пряко влияе върху качеството и размера на записа.
+		\n<b>256 kbps</b> добро качество.
+		\n<b>192 kbps</b> средно качество.
+		\n<b>128 kbps</b> средно ниво на качество. Стандартен битрейт за подкасти. <b>(препоръчан)</b>
+		\n<b>96 kbps</b> обикновено се използва за реч или стрийминг с ниско качество.
+		\n<b>48 kbps</b> обикновено приемлив само за реч.
+		</string>
+
+	<string name="info_bitrate_header_html"><![CDATA[<b>Битрейт</b> е размерът на данните в секунда звук. Пряко влияе върху качеството и размера на записа.]]></string>
+	<string name="info_bitrate_256kbps_html"><![CDATA[<b>256 kbps</b> добро качество.]]></string>
+	<string name="info_bitrate_192kbps_html"><![CDATA[<b>192 kbps</b> средно качество.]]></string>
+	<string name="info_bitrate_128kbps_html"><![CDATA[<b>128 kbps</b> средно ниво на качество. Стандартен битрейт за подкасти. <b>(препоръчан)</b>]]></string>
+	<string name="info_bitrate_96kbps_html"><![CDATA[<b>96 kbps</b> обикновено се използва за реч или стрийминг с ниско качество.]]></string>
+	<string name="info_bitrate_48kbps_html"><![CDATA[<b>48 kbps</b> обикновено приемлив само за реч.]]></string>
+
+	<string name="info_channels">
+		<b>Стерео</b> — записват се два отделни канала. Всеки стерео говорител получава различен звуков сигнал. <b>(препоръчано)</b>
+		\n<b>Моно</b> — записва се един сигнален канал. Може да се възпроизвежда през няколко говорителя, но всички те възпроизвеждат един и същ сигнал.
+		</string>
+
+	<string name="info_channels_html"><![CDATA[
+<b>Стерео (двуканален):</b> Записва два независими аудио канала, създавайки усещане за пространство и посока. <b>(Препоръчано)</b>
+<br/><br/><b>Моно (едноканален):</b> Записва един аудио канал. Същият сигнал се възпроизвежда от всички говорители.
+]]></string>
+
+	<string name="info_audio_source_html"><![CDATA[
+<b>По подразбиране:</b> Препоръчаната от производителя настройка. Обикновено се държи като опцията <b>Микрофон</b>, но позволява на устройството да приложи собствена оптимизирана хардуерна настройка.
+<br/><br/><b>Микрофон:</b> Стандартната настройка за микрофон. Най-добра за обща употреба. Балансира автоматично силата на гласа, като улавя естествената атмосфера.
+<br/><br/><b>Гласова комуникация:</b> Специално предназначена за яснота на човешкия глас. Най-добра за Bluetooth, тъй като активира шумоподтискане и ехо отмяна.
+<br/><br/><b>Необработен:</b> Улавя суров звук без системни филтри или корекции. Без премахване на фоновия шум и без изравняване на силата. Най-добра за висококачествена или професионална употреба.
+<br/><br/><b>Системен звук:</b> Записва това, което възпроизвеждат други приложения, вместо звука от микрофона. Приложенията могат да откажат да бъдат записвани, затова защитеното съдържание и обажданията остават беззвучни.
+]]></string>
+	<string name="info_3gp"><b>3gp</b> е мултимедиен контейнерен формат, разработен за мобилни телекомуникационни услуги. Използвайте го, ако трябва да спестите място.</string>
+	<string name="info_m4a"><b>M4a</b> форматът е кодиран с AAC аудио кодек, осигурява добро качество и малък размер. <b>(препоръчан)</b></string>
+	<string name="info_wav"><b>Wav</b> е формат за некомпресирани аудио данни. Заема много повече място от другите формати. Необходим е за специфични случаи.</string>
+	<string name="info_stereo"><b>Стерео</b> — записват се два отделни канала. Всеки стерео говорител получава различен звуков сигнал. <b>(препоръчано)</b></string>
+	<string name="info_mono"><b>Моно</b> — записва се един сигнален канал. Може да се възпроизвежда през няколко говорителя, но всички те възпроизвеждат един и същ сигнал.</string>
+	<string name="info_bitrate_48"><b>48 kbps</b> обикновено приемлив само за реч.</string>
+	<string name="info_bitrate_96"><b>96 kbps</b> обикновено се използва за реч или стрийминг с ниско качество.</string>
+	<string name="info_bitrate_128"><b>128 kbps</b> средно ниво на качество. Стандартен битрейт за подкасти. <b>(препоръчан)</b></string>
+	<string name="info_bitrate_192"><b>192 kbps</b> средно качество.</string>
+	<string name="info_bitrate_256"><b>256 kbps</b> добро качество.</string>
+	<string name="info_bitrate_288"><b>288 kbps</b> много добро качество.</string>
+	<string name="info_sample_rate_8k"><b>8kHz</b> честотата на дискретизация е с по-малка честотна лента от съвременните телефонни системи. Не е подходяща за сериозни записи.</string>
+	<string name="info_sample_rate_16k"><b>16kHz</b> е по-добра от 8kHz.</string>
+	<string name="info_sample_rate_22k"><b>22kHz</b> е популярна честота за ниски битрейти като 64 kbps.</string>
+	<string name="info_sample_rate_32k"><b>32kHz</b> е малко по-добра от 22kHz.</string>
+	<string name="info_sample_rate_44k"><b>44,1kHz</b> е честотата на дискретизация на аудио CD дискове. <b>(препоръчана)</b></string>
+	<string name="info_sample_rate_48k"><b>48kHz</b> е честотата на дискретизация, използвана за DVD дискове.</string>
+	<string name="recording_format">Формат на записа:</string>
+	<string name="bitrate">Битрейт:</string>
+	<string name="channels">Брой канали:</string>
+	<string name="sample_rate">Честота на дискретизация:</string>
+	<string name="size_per_min">%s Мб/мин очакван размер</string>
+	<string name="value_khz">%d kHz</string>
+	<string name="value_hz">%d Hz</string>
+	<string name="value_kbps">%d kbps</string>
+	<string name="stereo">Стерео</string>
+	<string name="mono">Моно</string>
+	<string name="records_location">Местоположение на записите:\n%s</string>
+	<string name="feature_not_available_in_android_10">Тази функция вече не е налична в Android 10 или по-нова версия.</string>
+	<string name="size">%s Мб</string>
+	<string name="move_records">Преместване на %d записа</string>
+
+	<string name="error_unknown">Възникна грешка</string>
+	<string name="error_cant_create_file">Не бе създаден файл</string>
+	<string name="error_failed_to_start_recording">Грешка при стартиране на записа</string>
+	<string name="error_invalid_output_file">Невалиден формат</string>
+	<string name="error_file_exists">Файл с такова име съществува!</string>
+	<string name="error_failed_to_rename">Грешка при преименуването на записа!</string>
+	<string name="error_failed_to_init_recorder">Грешка при инициализиране на записващото устройство</string>
+	<string name="error_failed_to_init_player">Грешка при инициализиране на плейъра</string>
+	<string name="error_player_data_source">Плейърът не може да прочете файла</string>
+	<string name="error_unable_to_read_sound_file">Грешка при отварянето на файла</string>
+	<string name="error_permission_denied">Няма разрешение за четене</string>
+	<string name="error_process_waveform">Не може да се нарисува формата на вълната</string>
+	<string name="error_lost_records">Някои от вашите записи са изтрити или преместени</string>
+	<string name="local_storage_info_title">Записите се съхраняват на устройството</string>
+	<string name="local_storage_info_message">Записите не се архивират в облака. Изтриването на приложението или неговите данни ще ги изтрие завинаги.</string>
+	<string name="broken_record_title">Прекъснат запис</string>
+	<string name="broken_record_message">Записът \'%s\' е прекъснат (вероятно поради рестартиране на устройството) и файлът може да е повреден. Искате ли да опитате да го възстановите?</string>
+	<string name="btn_restore">Възстановяване</string>
+	<string name="msg_broken_record_restored">Записът \'%s\' е възстановен успешно</string>
+	<string name="error_broken_record_restore_failed">Неуспешно възстановяване на записа. Файлът може да е невъзстановим.</string>
+	<string name="error_no_available_space">Няма свободно място!</string>
+	<string name="error_failed_access_to_storage">Грешка при достъп до файловото хранилище</string>
+	<string name="error_on_recording">Грешка при записване!</string>
+	<string name="error_failed_to_restore">Грешка при възстановяване на записа!</string>
+	<string name="error_failed_to_delete">Грешка при изтриването на записа!</string>
+	<string name="error_recording_already_started">Записът вече е стартиран!</string>
+
+	<string name="move_public_storage_records_message">Необходимо е преместване на записите от публичното хранилище</string>
+	<string name="later">По-късно</string>
+	<string name="move">Преместване</string>
+	<string name="move_all">Преместване на всички</string>
+
+	<string name="button_record">Запис</string>
+	<string name="button_stop">Стоп</string>
+	<string name="button_pause">Пауза</string>
+	<string name="button_resume">Продължаване</string>
+	<string name="button_finish">Край</string>
+	<string name="playback_speed_value">%1$sx</string>
+	<string name="playback_speed_value_description">Скорост на възпроизвеждане %1$s</string>
+	<string name="legacy_app">Стара версия</string>
+	<string name="legacy_app_subtitle">Превключване към стария интерфейс</string>
+	<string name="switch_to_legacy">Превключване към стара версия</string>
+	<string name="new_audio_recorder_available">Налична е нова версия на Audio Recorder</string>
+	<string name="try_new_app_subtitle">Запазва всички ваши записи — позволява да се върнете обратно по всяко време</string>
+	<string name="try_new_app">Опитайте новото приложение</string>
+
+	<string name="about_body"><![CDATA[
+    	<b>Audio Recorder 2026</b><br>
+		Версия %s
+	]]></string>
+
+	<string-array name="theme_colors2">
+		<item>Blue Gray</item>
+		<item>Черно</item>
+		<item>Синьо-зелено</item>
+		<item>Синьо</item>
+		<item>Тъмнолилаво</item>
+		<item>Розово</item>
+		<item>Яркооранжево</item>
+		<item>Червено</item>
+		<item>Кафяво</item>
+	</string-array>
+
+	<string-array name="formats2" translatable="false">
+		<item>M4a</item>
+		<item>Wav</item>
+		<item>3gp</item>
+	</string-array>
+
+	<string-array name="bit_rates2">
+		<item>48 kbps</item>
+		<item>96 kbps</item>
+		<item>128 kbps</item>
+		<item>192 kbps</item>
+		<item>256 kbps</item>
+		<item>288 kbps</item>
+	</string-array>
+
+	<string-array name="sample_rates2">
+		<item>8kHz</item>
+		<item>16kHz</item>
+		<item>22kHz</item>
+		<item>32kHz</item>
+		<item>44.1kHz</item>
+		<item>48kHz</item>
+	</string-array>
+
+	<string-array name="channels">
+		<item>Стерео</item>
+		<item>Моно</item>
+	</string-array>
+
+	<string name="duration_days_hours_minutes">%1$dд %2$dч %3$dмин</string>
+	<string name="duration_hours_and_minutes">%1$dч %2$dмин</string>
+	<string name="duration_minutes">%1$dмин</string>
+
+	<string name="app_widget_description">Джаджа за стартиране на запис</string>
+
+	<string name="bluetooth_microphone_available">Наличен Bluetooth микрофон</string>
+	<string name="bluetooth_always_use_when_available">Винаги използвай Bluetooth микрофон, когато е наличен</string>
+	<string name="audio_source">Аудио източник</string>
+	<string name="audio_source_default">По подразбиране</string>
+	<string name="audio_source_mic">Микрофон</string>
+	<string name="audio_source_voice_communication">Гласова комуникация</string>
+	<string name="audio_source_unprocessed">Необработен</string>
+	<string name="audio_source_system">Системен звук</string>
+
+	<string name="database_update_in_progress">Обновяване на базата данни</string>
+
+	<string name="notification_channel_playback_name">Аудио възпроизвеждане</string>
+	<string name="notification_channel_playback_description">Показва напредъка на аудио възпроизвеждането</string>
+	<string name="notification_channel_recording_name">Аудио запис</string>
+	<string name="notification_channel_recording_description">Показва напредъка на аудио записа</string>
+	<string name="status_recording_active">Записването е активно</string>
+	<string name="status_recording_paused">Записването е на пауза</string>
+	<string name="navigate_back">Назад</string>
+    <string name="dropdown_menu">Меню</string>
+
+    <!-- Name format constructor -->
+    <string name="name_format_edit">Редактиране на формата на името</string>
+    <string name="name_format_preview">Преглед</string>
+    <string name="name_format_preview_empty">Добавете елементи, за да съставите име</string>
+    <string name="name_format_your_format">Вашият формат</string>
+    <string name="name_format_empty_hint">Докоснете елементите по-долу, за да ги добавите към формата си.</string>
+    <string name="name_format_remove_element">Премахване на елемента</string>
+    <string name="name_format_date_and_time">Дата и час</string>
+    <string name="name_format_other">Брояч и текст</string>
+    <string name="name_format_dividers">Разделители</string>
+    <string name="name_format_presets">Шаблони</string>
+    <string name="name_format_add_text">Добавяне на текст</string>
+    <!-- Name format element labels -->
+    <string name="name_format_timestamp">Времеви печат</string>
+    <string name="name_format_year">Година</string>
+    <string name="name_format_month">Месец</string>
+    <string name="name_format_month_name">Име на месеца</string>
+    <string name="name_format_day">Ден</string>
+    <string name="name_format_day_of_week">Ден от седмицата</string>
+    <string name="name_format_hour_24">Час (24 ч)</string>
+    <string name="name_format_hour_12">Час (12 ч)</string>
+    <string name="name_format_am_pm">AM/PM</string>
+    <string name="name_format_minute">Минута</string>
+    <string name="name_format_second">Секунда</string>
+    <string name="name_format_counter">Брояч</string>
+    <string name="name_format_text">Текст</string>
+    <!-- Name format preset labels -->
+    <string name="name_format_preset_timestamp">Времеви печат</string>
+    <string name="name_format_preset_date">Дата</string>
+    <string name="name_format_preset_date_us">Дата САЩ</string>
+    <string name="name_format_preset_date_iso8601">Дата ISO 8601</string>
+    <string name="name_format_preset_date_long">Дълга дата</string>
+    <string name="name_format_preset_custom">Персонализиран</string>
+</resources>

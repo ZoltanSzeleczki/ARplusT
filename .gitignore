@@ -1,0 +1,12 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+
+# Large Parakeet V3 model binaries - download from Hugging Face instead:
+# csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8
+app/src/main/assets/parakeet-v3-int8/*.onnx
