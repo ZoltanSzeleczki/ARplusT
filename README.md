@@ -6,14 +6,25 @@ The original source files and their copyright/license headers are kept unchanged
 
 **Purpose of this fork:** add on-device transcription (speech-to-text) using the
 **NVIDIA Parakeet V3** model (int8-quantized, run through sherpa-onnx / ONNX Runtime).
-Transcription is user-triggered from a record's menu and writes a same-named `.txt`
-next to the audio file. Long recordings are processed in pause-aware segments so the
-app does not run out of memory or crash.
+
+**How transcription works:**
+- Transcription is user-triggered from a record's menu (3-dot menu -> Transcribe).
+- The transcript is written automatically to the **same directory as the recordings**
+  (the configured record/output directory), as a same-named `.txt` file next to the
+  audio file (e.g. `meeting.m4a` -> `meeting.txt`).
+- Long recordings are processed in **~30-second slices with pause detection**: a slice
+  closes at the first silence after 30 s (hard cap 45 s), and the next slice starts at
+  the cut point. Each slice uses a fresh recognizer stream, and the partial results are
+  appended into a single `.txt`. This keeps memory bounded and avoids crashes on long
+  recordings.
 
 **Model:** the Parakeet V3 int8 model is not bundled in the repo. It can be downloaded
 from Hugging Face:
 `csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8`
 (https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8)
+
+**Credits:** the transcription code in this fork was developed with the help of the
+**Tim AI agent** (seniordeveloper).
 
 ---
 
