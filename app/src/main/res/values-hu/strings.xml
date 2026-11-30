@@ -1,0 +1,5 @@
+<resources>
+    <string name="transcribe_language_1">Elsődleges nyelv</string>
+    <string name="transcribe_language_2">Másodlagos nyelv</string>
+    <string name="transcribe_language_automatic">Auto</string>
+</resources>
